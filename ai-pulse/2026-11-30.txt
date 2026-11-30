@@ -1,0 +1,3 @@
+An Android banking toolkit sends each victim's texts to an LLM to estimate their wealth, so operators hit the richest phones first, CloudSEK reports. It targets 182 banks. SMS one-time codes were already a weak second factor. Now the inbox is a scored lead list.
+---
+Source: CloudSEK https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal

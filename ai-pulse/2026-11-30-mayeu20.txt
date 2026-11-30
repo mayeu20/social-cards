@@ -1,0 +1,12 @@
+50% of engineers writing 95% of their code with AI. Simon Willison just scored that prediction: "we're there, at least among the engineers I can observe." The line I'd keep: the only skill fading is typing the code.
+
+AI Pulse, three for Monday. Two more below.
+---
+Hugging Face's new swarm series asks the question I wish every multi-agent demo answered: did the agents cooperate, or did we just spend more? Its example: in Anthropic's bug-hunting test, matched to the same code, results per million tokens were about the same.
+---
+"There will be computer solutions in physics which physicists cannot understand anymore." Mario Krenn (Tübingen) in an MIT Technology Review book excerpt. He calls that unacceptable and bets on tools, maybe AI ones, that break answers into chunks we can follow.
+---
+Sources:
+1. https://simonwillison.net/2026/Nov/29/lennys-podcast/
+2. https://huggingface.co/blog/training-swarms
+3. https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/
