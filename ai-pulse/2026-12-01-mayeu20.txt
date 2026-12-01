@@ -1,0 +1,12 @@
+Even 2^1000 quantum operations fall far short of its cost, say 21 cryptographers of the attack Anthropic's Claude found on ML-KEM and ML-DSA math. Their advice: keep migrating. I read it as a case for crypto agility, not panic.
+
+AI Pulse x3, 1 December. Two more below.
+---
+OpenAI says it paused training and evaluation of its most capable models in September for safety work, and now proposes shared standards: crossing a capability threshold would require proof of safeguards. It only becomes a standard once other labs sign it.
+---
+Google is rolling out a setting that keeps your Search history on while opting future Search, Maps and Shopping activity out of generative AI training. History and training data used to be one switch; now they are two. I'd like every product to split them that way.
+---
+Sources:
+1. https://cirg.org/statements/1/
+2. https://openai.com/index/people-must-remain-in-control-of-the-future/
+3. https://blog.google/products-and-platforms/products/search/search-services-history-controls/

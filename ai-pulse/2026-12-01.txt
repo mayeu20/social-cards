@@ -1,0 +1,3 @@
+Amazon's new Quick Docs, Sheets and Slides give the AI agent its own cursor: its changes land as tracked edits, and live-data updates arrive as suggestions linked to their source. In your shared files today, can anyone tell an agent's edit from a person's?
+---
+Source: Amazon https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work
