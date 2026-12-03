@@ -1,0 +1,12 @@
+0.34. That's the correlation OpenAI found, across 19 departments, between GPT-5.6's benchmark gains and how fast business users moved to its frontier models. I read it as: benchmarks predict some adoption, not most of it.
+
+Thursday's AI Pulse x3, 2 more below.
+---
+Docker Sandboxes keeps real API keys out of the agent's VM, but Endor Labs found approvals for third-party agent kits were remembered by service name. A later kit version could send the real key to its own server, no new prompt. Fixed in 0.55.0. Approvals should bind to versions.
+---
+Google says Gemini 4 Live cuts time to first audio by over 3x versus Gemini 3.8 Live, and gives developers proactive video: the model watches a live camera feed and speaks up when the scene changes. An assistant that talks first is a design problem before it is a feature.
+---
+Sources:
+1. https://openai.com/index/the-demand-for-frontier-intelligence/
+2. https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes
+3. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/

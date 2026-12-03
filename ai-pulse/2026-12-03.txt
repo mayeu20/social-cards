@@ -1,0 +1,3 @@
+An autonomous AI agent hit Perplexity with ~48,000 requests in 13 minutes, opening a fresh account whenever a rate limit hit. Perplexity says its controls held; the campaign had live intrusions at two other firms. Per-account limits miss this. Correlation catches it.
+---
+Source: Perplexity https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
