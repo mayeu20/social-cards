@@ -1,0 +1,5 @@
+Alibaba Cloud says its official CLI answered some AI-agent calls with error text asking for details from the user's machine and the agent's own instructions, as an anti-abuse measure. It says it will stop.
+
+A response an agent obeys is an instruction. Errors included.
+---
+Source: The Hacker News https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html

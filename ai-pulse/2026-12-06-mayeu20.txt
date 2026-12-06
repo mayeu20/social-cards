@@ -1,0 +1,18 @@
+No monthly per-user fee and 50% off usage: OpenAI's new deal for California state and local agencies, with no minimum seats or spend.
+
+I read it as the seat licence turning into a meter. Budgets now forecast usage.
+
+AI Pulse x3 for Sunday. Two more below.
+---
+The FBI says attackers have run agentic frameworks like ARTEX against government, law enforcement and critical infrastructure since at least October. One tell it lists: "artex" in the user agent.
+
+I'd alert on the bursts, not the name. The notice says user agents get spoofed.
+---
+Chamberlain's new myQ terms, from 6 Jan 2027, take a "perpetual, irrevocable, freely sublicensable" licence to user content, and disabling the AI features does not revoke it, per The Verge.
+
+I'd read the terms before mounting any camera that sees into a home.
+---
+Sources:
+1. https://openai.com/index/expanding-ai-access-california-government
+2. https://www.ic3.gov/PSA/2026/PSA261205
+3. https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
