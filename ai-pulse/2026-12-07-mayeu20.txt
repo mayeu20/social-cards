@@ -1,0 +1,12 @@
+5.1 points higher at 49% lower cost: Microsoft's Freehand, a ~200-word prompt and one bash tool, against each vendor's own coding harness. With smaller models the order flips. The big models are outgrowing their scaffolding.
+
+AI Pulse x3 for 7 December. Two more below.
+---
+Chrome will stop trusting certificate chains with an ECDSA P-256 CA key on 15 March 2027, with a full-page warning for visitors. The trigger is the CA key, not your site's own key. I'd check every intermediate now, not in February.
+---
+YouTube is excluding fully AI-generated tracks from subscription payouts, and its likeness detection now covers singing voices for artists who opt in. Tidal and Deezer moved first. The payout pool is where AI music policy actually gets decided.
+---
+Sources:
+1. https://github.com/microsoft/FreeHand
+2. https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+3. https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music

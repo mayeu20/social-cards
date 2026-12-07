@@ -1,0 +1,3 @@
+OpenAI's chief scientist, Jakub Pachocki, told MIT Technology Review: "We must establish a stopping point" on model capability. On 4 Dec, Anthropic shared its own in-house perplexity scores, the measure he proposed. A limit needs a shared yardstick first. Who audits it?
+---
+Source: MIT Technology Review https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
